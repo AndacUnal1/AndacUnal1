@@ -16,8 +16,7 @@ I'm a senior Electrical and Electronics Engineering student at Bahçeşehir Univ
 | [Dual Digital Dice Circuit](https://github.com/AndacUnal1/dual-digital-dice-circuit) | Hardware-based dual dice simulator using independent timer, counter, and display chains | 555 timer, CD4017, 7447, Proteus |
 | [Digital Traffic Light Controller](https://github.com/AndacUnal1/digital-traffic-light-controller) | Parameterized FSM traffic controller with automated verification | Verilog HDL, Vivado, FPGA |
 | [Audio Balance Indicator](https://github.com/AndacUnal1/audio-balance-indicator) | Analog stereo level comparison with LED feedback | KiCad, analog electronics, PCB design |
-
-The source files for my ESP32-based smart-home prototype will be added in a future update.
+| [Smart Home Appliances](https://github.com/AndacUnal1/smart-home-appliances) | Remote control, automation, and notifications for a connected-home prototype | Arduino Mega, ESP32, C++, JavaScript |
 
 ## Technical skills
 
@@ -35,4 +34,3 @@ The source files for my ESP32-based smart-home prototype will be added in a futu
 ## Beyond engineering
 
 I'm also interested in scuba diving, basketball, guitar, and gaming.
-
