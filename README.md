@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Andaç Ünal
 
-<!--
-**AndacUnal1/AndacUnal1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a senior Electrical and Electronics Engineering student at Bahçeşehir University in Istanbul, focused on turning engineering theory into working hardware and software.
 
-Here are some ideas to get you started:
+## Areas of interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Embedded systems and hardware-software integration
+- FPGA design, Verilog HDL, and finite-state machines
+- Analog electronics and PCB design
+- Research and development
+
+## Featured projects
+
+| Project | Focus | Tools |
+| --- | --- | --- |
+| [Dual Digital Dice Circuit](https://github.com/AndacUnal1/dual-digital-dice-circuit) | Hardware-based dual dice simulator using independent timer, counter, and display chains | 555 timer, CD4017, 7447, Proteus |
+| [Digital Traffic Light Controller](https://github.com/AndacUnal1/digital-traffic-light-controller) | Parameterized FSM traffic controller with automated verification | Verilog HDL, Vivado, FPGA |
+| [Audio Balance Indicator](https://github.com/AndacUnal1/audio-balance-indicator) | Analog stereo level comparison with LED feedback | KiCad, analog electronics, PCB design |
+
+The source files for my ESP32-based smart-home prototype will be added in a future update.
+
+## Technical skills
+
+- **Programming:** C, C++, C#, Python
+- **Embedded and digital design:** ESP32, Arduino, FPGA fundamentals, FSM design, HDL simulation
+- **Engineering tools:** Vivado, Proteus, KiCad, MATLAB, LTspice
+- **Software tools:** Visual Studio, Microsoft Office
+
+## Languages
+
+- Turkish — Native
+- English — Advanced
+- German — B1
+
+## Beyond engineering
+
+I'm also interested in scuba diving, basketball, guitar, and gaming.
+
